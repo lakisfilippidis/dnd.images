@@ -137,7 +137,6 @@ class: "warlock"
                         </ul>
                     </td>
                 </tr>
-            </tbody>
                 <tr>
                     <td>🪓</td><td><strong>Палица, булава, боевой молот, кувалда</strong> (только для покровителя Баир)</td><td>
                         <strong>Уровень 2:</strong>
@@ -154,6 +153,7 @@ class: "warlock"
                         </ul>
                     </td>
                 </tr>
+            </tbody>
         </table>
         <h2 id="patron-bond">Узы Покровителя (Patron Bond)</h2>
         <table>
