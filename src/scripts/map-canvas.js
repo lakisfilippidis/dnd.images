@@ -16,11 +16,13 @@ const PALETTE = [
 const BRUSH = { small: 18, medium: 36, large: 64 };
 const STROKE_ALPHA = 0.55;
 
-// Inline SVG icons (no emoji, per project rules). 24x24, currentColor.
+// Inline SVG icons (no emoji, per project rules): Sergey Chikin's
+// 200-electronic/left-click, 340-office/eraser and 160-beauty&health/clear
+// (https://sergeychikin.ru/365/), viewBox cropped to the glyph, currentColor.
 const ICONS = {
-  cursor: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M5 3l14 7-6 1.5L10 18 5 3z"/></svg>',
-  eraser: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 16l7-7 6 6-4 4H8l-4-4z"/><path d="M13 5l6 6"/></svg>',
-  clear: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M9 7V4h6v3"/><path d="M6 7l1 13h10l1-13"/></svg>',
+  cursor: '<svg viewBox="31 38 72 111" width="20" height="20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M75,148.75c-20.79,0-27.4-8-27.4-43.13,0-33.91,6.51-42.53,25.24-43.11L73,74c-2.86.61-3.91,2.92-3.91,9.33,0,6.57,1,8.84,4.08,9.39l.1,10.24,3.89.21.32-10.57C80.06,91.9,81,89.55,81,83.34c0-5.71-.81-8.15-3-9.06l.35-11.72c17.82.88,24.06,9.62,24.06,43.06C102.4,141.07,95.79,148.75,75,148.75ZM58.24,56.57,54.57,40.08l8.07-.86-.66,17Zm-22-13.8,7.37-4.43L53.71,58.19l-3.19,2.7ZM46.35,67,31.86,63.9l2.88-7.64,12.44,7.31Z"/></svg>',
+  eraser: '<svg viewBox="32 61 86 87" width="20" height="20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M117.26,147.48H45.08s-3.62-2.66-8-6-5.61-8.37-3.1-14c2.84-6.38,5.81-12.9,5.81-12.9L77.91,65.59c3.53-4.54,7.13-6.05,11.51-2.72,4.77,3.63,8.4,6.3,13.24,10,4.52,3.44,5.61,6.65,4.43,10.42-1.34,4.27-2.75,8.72-2.75,8.72L65.25,142c9.5-.07,24.36-.2,26.72-.2C112,141.82,115.46,144.64,117.26,147.48ZM75.18,118.81,98.52,90.65l-16-11.75L59.49,108Z"/></svg>',
+  clear: '<svg viewBox="17 62 100 88" width="20" height="20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M115.27,105.56,81.1,95.69l1.61-5.61,13.16-3.62s2.89-11.24,4.78-18.92c2.29-9.31,18.4-5.28,15.18,3.52-2.67,7.32-6.72,19-6.72,19L117,99.42Zm-19.41,44A65.29,65.29,0,0,1,86,147l2.16-9.4-8.54,6.76A56.89,56.89,0,0,1,73,140.61l8.34-14.36-15.75,8.53A74.77,74.77,0,0,1,49.7,112.85c15.66.73,26.9-8.65,30.25-13.55l32.44,11.31C110.84,122.84,103.13,141,95.86,149.58ZM67.32,90.11H65.54C64.81,81,61.73,78,54,77.19l.18-1.9c8.16-.58,10.6-2.47,11.2-11.16L67.23,64c1,7.76,2.63,10.83,11.77,11.29l.09,2C70,77.82,67.94,80.94,67.32,90.11Zm-8.66,3.81.15,3.36c-15.12.89-18.59,6.11-19.64,21.41h-3C35,103.48,29.85,98.45,17,97.14L17.3,94C30.92,93,35,89.85,36,75.34l3-.25C40.68,88,43.41,93.16,58.66,93.92Z"/></svg>',
 };
 
 const STYLE = `
@@ -188,9 +190,9 @@ class MapCanvas extends HTMLElement {
   _buildToolbar() {
     const tb = this.toolbar;
 
-    // Collapse the toolbar out of the way.
+    // Collapse the toolbar out of the way (Chikin's 360-symbols/arrows/cross).
     const collapse = this._btn("collapse", "Скрыть инструменты",
-      '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>');
+      '<svg viewBox="34 64 82 81" width="18" height="18" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M115.18,130.83l-13.05,13.28L74.94,116.05,48.51,144.52l-13.28-13,27.91-27L34.82,78.07,47.35,64.58,74.68,92.7l26.58-28.53,13.5,12.53L86.5,104.19Z"/></svg>');
     collapse.addEventListener("click", () => this._setToolbarHidden(true));
 
     // Cursor.
