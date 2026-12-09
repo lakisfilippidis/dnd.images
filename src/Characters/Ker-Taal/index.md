@@ -1,5 +1,5 @@
 ---
-title: "Херихор"
+title: "Кер-Таал"
 class: "priest"
 portrait: character_image.jpg
 stats:
@@ -22,7 +22,7 @@ combat:
     value: "30"
 ---
 
-# Херихор
+# Кер-Таал
 
 ## Основная информация
 **Раса:** **[Кел'друм (Kel'drum)](../../Races/Kel-drum/)**
