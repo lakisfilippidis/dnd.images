@@ -73,5 +73,5 @@ alchemyLab: true
 
         <h2 id="builds">Примеры сборок</h2>
         <ul>
-            <li><a href="../../Characters/Astrid/">Астрид</a> — целительница верхом на рыси, 3-й уровень</li>
+            <li><a href="../../Characters/Astrid/">Астрид</a> — полевой медик верхом на рыси, 3-й уровень</li>
         </ul>
