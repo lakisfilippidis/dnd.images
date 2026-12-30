@@ -52,6 +52,7 @@ const spheres = [
 // занята чипом «За отыгрыш», артисту досталась лира.
 const classes = [
   { id: "all", title: "Без класса", icon: "person.svg" },
+  { id: "alchemist", title: "Для алхимика", icon: "flask.svg" },
   { id: "artist", title: "Для артиста", icon: "lyre.svg" },
   { id: "fighter", title: "Для бойца", icon: "sword2.svg" },
   { id: "savage", title: "Для дикаря", icon: "battleaxe.svg" },

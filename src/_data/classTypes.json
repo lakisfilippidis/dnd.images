@@ -1,4 +1,8 @@
 {
+  "alchemist": {
+    "icon": "flask.svg",
+    "label": "Алхимик"
+  },
   "artist": {
     "icon": "theatre.svg",
     "label": "Артист"
